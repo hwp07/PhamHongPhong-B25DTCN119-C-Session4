@@ -31,6 +31,7 @@ int main() {
         tien = 50 * 10000 + 50 * 15000 + 50 * 20000 + 50 * 25000 + (soDien - 200) * 30000;
     } 
     
+    printf("So dien tieu thu: %d \n",soDien);
     printf("So tien phai tra: %d ",tien);
     return 0;
 }

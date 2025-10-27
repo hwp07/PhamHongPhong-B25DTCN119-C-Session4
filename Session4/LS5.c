@@ -1,27 +1,20 @@
 #include<stdio.h>
 int main(){
-	int num1,num2;
-	printf("Nhap chi so cu: ");
-	scanf("%d",&num1);
-	printf("Nhap chi so moi: ");
-	scanf("%d",&num2);
-	int result = num2 - num1;
+	int num1,num2,num3;
 	
-	if(num1 >= 0 && num2 < 50){
-		int result1 = result * 10000;
-		printf("So dien tieu thu: %d",result1);
-	} else if(num2 < 100){
-		int result2 = result * 15000;
-		printf("So dien tieu thu: %d",result2);
-	} else if(num2 < 150){
-		int result3 = result * 20000;
-		printf("So dien tieu thu: %d",result3);	
-	} else if(num2 < 200){
-		int result4 = result * 25000;
-		printf("So dien tieu thu: %d",result4);	
-	} else if(num2 > 200){
-		int result5 = result * 30000;
-		printf("So dien tieu thu: %d",result5);	
-	}	
+	printf("Nhap so nguyen thu nhat: ");
+	scanf("%d", &num1);
+	
+	printf("Nhap so nguyen thu hai: ");
+	scanf("%d", &num2);
+	
+	printf("Nhap so nguyen thu ba: ");
+	scanf("%d", &num3);
+	
+	if(num3 > num1 && num3 < num2){
+		printf("So thu 3 nam trong khoang giua so 1 va so 2");
+	} else if(num3 < num1 && num3 > num2){
+		printf("So thu 3 khong nam trong khoang giua so 1 va so 2");
+	}
 	return 0;
 }

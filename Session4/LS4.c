@@ -15,7 +15,7 @@ int main(){
 			printf("Thang %d co 28 hoac 29 ngay", month);
 			break;
 		default:
-			printf("Khong hop le");2
+			printf("Khong hop le");
 	}
 	return 0;
 }
